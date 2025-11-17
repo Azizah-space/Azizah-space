@@ -1,17 +1,11 @@
-# Hi there, I'm Azizah 👋  
-*"Turning data into insights— every number tells a story."* ✨  
-
-## About Me
+## Hi there, I'm Azizah 👋  
+About Me :
+- 🎯 Interested in **Business Analyst** and **Data-driven Projects**
 - 🌱 Currently **learning SQL** and building my journey in **Data Analytics**  
-- 🎯 Interested in **Business Analyst** and **Data-driven Projects**  
 - 💡 Skilled in Excel & Dashboard creation  
 - 💬 Open to discussions about **data, analytics, and career growth**  
-- 🔗 Reach me at: [LinkedIn](https://www.linkedin.com/in/azizah-awal-fitrah1/) | [Email Me](mailto:azizahawalfitrah@gmail.com)  
-
-## Featured Projects
-- Sales Overview Dashboard (Power BI) → Analyzed cosmetics sales data (2022), uncovering top-performing products & regional trends.  
-- Customer Churn Analysis (Excel) → Identified churn drivers and visualized retention opportunities.  
-👉 [View More Projects Here](https://github.com/Azizah-space/Azizah_Portofolio)  
+- 🔗 Reach me at: [LinkedIn](https://www.linkedin.com/in/azizah-awal-fitrah1/) | [Email](mailto:azizahawalfitrah@gmail.com)  
+- 👉 **Analytics Projects** [View Here!](https://github.com/Azizah-space/Azizah_Portofolio)  
 
 ## Learning Journey
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
