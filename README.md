@@ -2,7 +2,7 @@
 About Me :
 - 🎯 Interested in **Business Analyst** and **Data-driven Projects**
 - 🌱 Currently **learning SQL** and building my journey in **Data Analytics**  
-- 💡 Skilled in Excel & Dashboard creation  
+- 💡 Skilled in Excel & Power BI 
 - 💬 Open to discussions about **data, analytics, and career growth**  
 - 🔗 Reach me at: [LinkedIn](https://www.linkedin.com/in/azizah-awal-fitrah1/) | [Email](mailto:azizahawalfitrah@gmail.com)  
 - 👉 **Analytics Projects** [View Here!](https://github.com/Azizah-space/Azizah_Portofolio)  
