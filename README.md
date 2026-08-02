@@ -1,11 +1,11 @@
 ## Hi there, I'm Azizah 👋  
 About Me :
 - 🎯 Interested in **Business Analyst** and **Data-driven Projects**
-- 🌱 Currently **learning SQL** and building my journey in **Data Analytics**  
+- 🌱 Currently **learning SQL** and building my journey in **Data Analytics**
+- 🌐 Portfolio: [View My Portfolio ↗](https://charming-trifle-dbcb3c.netlify.app/) 
 - 💡 Skilled in Excel & Power BI 
 - 💬 Open to discussions about **data, analytics, and career growth**  
-- 🔗 Reach me at: [LinkedIn](https://www.linkedin.com/in/azizah-awal-fitrah1/) | [Email](mailto:azizahawalfitrah@gmail.com)  
-- 👉 **Analytics Projects** [View Here!](https://github.com/Azizah-space/Azizah_Portofolio)  
+- 🔗 Reach me at: [LinkedIn](https://www.linkedin.com/in/azizah-awal-fitrah1/) | [Email](mailto:azizahawalfitrah@gmail.com)   
 
 ## Learning Journey
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
